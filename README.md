@@ -6,5 +6,11 @@
 - [Ankit Mishra](https://github.com/devankitmishra)
 
 
-# [TO USE IT] 
-   DIGITAL-PROGRESS_CARD(http://digital-progress-card-1.onrender.com)
+# 🧾 Digital Progress Card
+
+🎓 **Digital Progress Card** is a modern web application that simplifies academic record management for schools, teachers, and students.  
+It allows users to generate, view, and manage student progress reports online — making traditional paper report cards a thing of the past.
+
+🌐 **Live Demo:** [digital-progress-card-1.onrender.com](http://digital-progress-card-1.onrender.com)
+
+---
